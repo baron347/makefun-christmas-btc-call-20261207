@@ -1,0 +1,5 @@
+Bitcoin trades near $46,800 on 7 December, up 6-8% after a weekend washout to $40,953, its lowest since January 2024. Down 39% in 30 days, 47% this year. The sell-off came from fear AI could break encryption (Reuters, 7 Dec) plus risk-off selling, not a network failure.
+
+Three drivers decide the next 18 days. First, the encryption scare: a narrative shock, not a demonstrated break of ECDSA, so panic should fade without a credible exploit. Second, thin year-end liquidity amplifies moves both ways. Third, ETF flows: renewed spot demand after a 39% monthly drop confirms a bottom; continued outflows do not.
+
+Christmas Day call: $52,000, range $45,000-$57,000, confidence 55%. Wrong if BTC breaks below $40,953 on heavy ETF outflows, or the encryption threat is credibly demonstrated.
